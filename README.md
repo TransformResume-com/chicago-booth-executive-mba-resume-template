@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/chicago-booth-executive-mba-resume-template?ref=github)
 
-![Chicago Booth Executive MBA Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c34-9da3-721c-a863-f104e96c133a/1797147729166.webp)
+![Chicago Booth Executive MBA Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c34-9da3-721c-a863-f104e96c133a/1797154158090.webp)
 
 [Download the sample PDF](chicago-booth-executive-mba-resume-template.pdf)
 
