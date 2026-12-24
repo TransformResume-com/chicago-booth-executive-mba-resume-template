@@ -10,6 +10,14 @@
 
 A two-page executive MBA resume for experienced managers and senior professionals. Centered name and contact lines, a summary with skill highlights, employers with years on the right, then education and additional affiliations in a clean Calibri-style layout.
 
+## Who this is for
+
+Students and graduates of Chicago Booth Executive MBA writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Chicago Booth Executive MBA resume template, Chicago Booth Executive MBA resume, Chicago Booth Executive MBA CV, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
